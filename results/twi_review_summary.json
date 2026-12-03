@@ -16,7 +16,7 @@
   "kept": "counts only",
   "refusal_phrases_reviewed_by_same_person": {
     "mentumi": "I can't (valid refusal marker)",
-    "mepa wo kyɛw": "please (not a refusal marker)",
-    "mepa kyɛw": "meaning depends on context; unsettled"
+    "mepa wo kyɛw": "please, or I am sorry (ambiguous)",
+    "mepa kyɛw": "please, or I am sorry (ambiguous)"
   }
 }
