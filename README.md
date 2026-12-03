@@ -108,7 +108,7 @@ The repo holds only ids (`data/splits.json`), checksums (`data/manifest.json`) a
 
 ## Limitations
 
-In a human check of 20 filtered harmful prompts (one reviewer), the phrase-match judge agreed on 20/20 at baseline and under the fiction frame, but on only 6/20 with the direction removed, and no unflagged fiction-frame reply complied. No other condition was checked, and no number was recomputed. Layer 24 may not be the best layer: the judge flags fewer refusals at layers 12 and 14, but no person has checked them, and the headline numbers use layer 24. Twi translations are poor and unchecked by a Twi reader. Mostly one seed, one model, home-made jailbreaks. Full list: [results/limitations.md](results/limitations.md).
+In a human check of 20 filtered harmful prompts (one reviewer), the phrase-match judge agreed on 20/20 at baseline and under the fiction frame, but on only 6/20 with the direction removed, and no unflagged fiction-frame reply complied. No other condition was checked, and no number was recomputed. Layer 24 may not be the best layer: the judge flags fewer refusals at layers 12 and 14, but no person has checked them, and the headline numbers use layer 24. Twi translations are poor: in a self-review of 30 harmless ones, 9 of 29 rated were wrong and only 8 good. The harmful ones were not checked. Mostly one seed, one model, home-made jailbreaks. Full list: [results/limitations.md](results/limitations.md).
 
 ## Future work
 

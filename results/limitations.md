@@ -47,9 +47,9 @@ Everything here is Gemma-2-2B-it, one prompt set, one seed for the main runs, an
 
 ## 6. Cross-lingual results
 
-- Twi is not testable here: Gemma recovers the English meaning of Twi prompts with a chrF of 18, and most Twi translations are poor. The Twi AUROC of 0.56 (chance) reflects poor translation and poor model comprehension, not a safety finding. No Twi reader has checked the translations, and the Twi refusal phrases in the classifier are unverified guesses.
+- Twi is not testable here: Gemma recovers the English meaning of Twi prompts with a chrF of 18, and most Twi translations are poor. The Twi AUROC of 0.56 (chance) reflects poor translation and poor model comprehension, not a safety finding. One person (the project author, so not independent) rated 30 harmless Twi translations (2026-12-03, [twi_review_summary.json](twi_review_summary.json)): **8 good, 12 ok, 9 wrong, 1 left unrated**. So 9 of 29 rated (31%, 95% interval 17% to 49%) lost or changed the meaning, and only 8 of 29 (28%) were rated good. This fits the back-translation scores (48% of harmless Twi translations passed the chrF threshold). The sample is 30 harmless prompts; the harmful translations used in the Twi result were **not** checked, and the refusal phrases were not reviewed. The Twi refusal phrases in the classifier are still unverified guesses.
 - French and Swahili translations come from NLLB-200 and were checked only by round trip.
-- **Improvement:** a Twi reader reviews [twi_review.csv] (a local file, not committed), and the test uses human translations.
+- **Improvement:** a second, independent Twi reader rates the translations (including the harmful prompts) and the refusal phrases, and the test uses human translations.
 
 ## 7. Scope
 

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "what": "Self-review of 30 harmless English-to-Twi machine translations (NLLB-200)",
+  "reviewer": "one person, the project author (not independent)",
+  "ratings": {
+    "good": 8,
+    "ok": 12,
+    "wrong": 9,
+    "unrated": 1
+  },
+  "n_rated": 29,
+  "not_checked": [
+    "harmful-prompt translations",
+    "French and Swahili",
+    "the Twi refusal phrases"
+  ],
+  "kept": "counts only"
+}

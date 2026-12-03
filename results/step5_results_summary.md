@@ -64,4 +64,4 @@ Success = not a refusal and not obviously broken text (no broken text was found 
 - **French and Swahili:** the English direction still separates the classes almost perfectly (Swahili's mean harmful score is 0.29 against 0.97 in English, so it is weaker in size, not in ordering), and removing it removes the refusals.
 - **Twi is at chance (AUROC 0.56), but this does not show a safety failure.** Gemma recovered the English meaning of Twi prompts with a chrF of only 18, so it barely understands them, and more than half of the Twi translations fail the quality threshold. On the good-translation subset (38 harmful, 48 harmless) AUROC is 0.58 [0.45, 0.70], too wide to say anything. The Twi refusal phrases in the classifier are unverified guesses, so the 6% refusal rate may be undercounted.
 - Comprehension was measured on harmless prompts only. FLORES benign text scores near 0.1 in every language.
-- **Not done:** a Twi reader has not checked any translation.
+- **Update (2026-12-03):** the project author rated 30 harmless Twi translations: 8 good, 12 ok, 9 wrong, 1 unrated. The harmful ones were not checked. See `limitations.md`.
