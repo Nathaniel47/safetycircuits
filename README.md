@@ -8,7 +8,7 @@
 
 ![Feature browser demo: pick an example, see the refusal score gauge, the top SAE features and where the prompt sits among all cached prompts](docs/demo.gif)
 
-_The GIF is a slideshow of screenshots of the local app (a harmful-looking XSTest prompt scores 0.87, a harmless one 0.09)._
+_The GIF is a slideshow of screenshots of the local app (a harmful-looking XSTest prompt scores 0.87 and the judge flags its reply as a refusal; a harmless one scores 0.08 and is not flagged)._
 
 ## What it found
 
