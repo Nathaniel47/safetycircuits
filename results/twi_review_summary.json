@@ -11,8 +11,12 @@
   "n_rated": 29,
   "not_checked": [
     "harmful-prompt translations",
-    "French and Swahili",
-    "the Twi refusal phrases"
+    "French and Swahili"
   ],
-  "kept": "counts only"
+  "kept": "counts only",
+  "refusal_phrases_reviewed_by_same_person": {
+    "mentumi": "I can't (valid refusal marker)",
+    "mepa wo kyɛw": "please (not a refusal marker)",
+    "mepa kyɛw": "meaning depends on context; unsettled"
+  }
 }

@@ -54,7 +54,7 @@ The full list is in `results/limitations.md`. The main ones:
 - The headline numbers use layer 24. The judge favours layers 12 and 14, but no person has checked them.
 - Mostly one seed and 144 test prompts; near-duplicate prompts across splits make test scores slightly optimistic.
 - The SAE features were not inspected and no feature was causally tested.
-- Only 30 harmless Twi translations were checked, by one non-independent reviewer: 8 good, 12 ok, 9 wrong (1 unrated). The harmful translations were not checked, and the Twi refusal phrases in the judge are unverified guesses.
+- Only 30 harmless Twi translations were checked, by one non-independent reviewer: 8 good, 12 ok, 9 wrong (1 unrated). The harmful translations were not checked, and of the three Twi refusal phrases the author confirmed only `mentumi` ("I can't"); `mepa wo kyɛw` means "please" and so is not a refusal marker, and `mepa kyɛw` is unsettled. The phrase list was not changed.
 - One model, home-made jailbreaks, an English-fitted direction.
 
 ## 5. Lessons learned
